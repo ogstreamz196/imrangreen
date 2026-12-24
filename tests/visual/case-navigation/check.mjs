@@ -87,6 +87,10 @@ try {
         for (const [label] of names) {
           const control = dock.getByRole("button", { name: label, exact: true });
           geometries.push(await checkTarget("dock " + label, control));
+          const labelWidth = await control.locator("span.max-w-full").evaluate((element) => ({
+            visible: element.clientWidth, content: element.scrollWidth,
+          }));
+          assert(labelWidth.content <= labelWidth.visible + 1, "Dock label truncates: " + label + " " + JSON.stringify(labelWidth));
         }
         const add = dock.getByRole("button", { name: "Add evidence or case information" });
         geometries.push(await checkTarget("dock add", add));

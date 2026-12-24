@@ -108,3 +108,6 @@
 
 ## In progress — navigation accessibility (24 December 2026)
 - Visual-only scope: `design/accessible-case-navigation` reserves `src/components/evidence/AppHeader.tsx`, `src/components/evidence/BottomNav.tsx`, an isolated synthetic browser fixture under `tests/visual/`, its verification-only public hosted workflow and this roadmap. Preserve every case action and the three-plus-action-plus-three dock; no Drive sync, evidence/records, authentication, backend, native or deployment changes. Do not open real case data in verification. Hold for exact verification and coordinated merge.
+
+### Verification checkpoint
+- First candidate `a5977a56`, public hosted run `51583469764`: typecheck, build, scoped lint, 8 synthetic browser profiles and all callback/focus/44px geometry checks passed (22 screenshots, no external requests). Manual screenshot review found the pre-existing 320px Timeline/Finances ellipsis, corrected with under-360px label typography and a no-truncation assertion. Await exact final rerun before merge. No live case documents or accounts used.
