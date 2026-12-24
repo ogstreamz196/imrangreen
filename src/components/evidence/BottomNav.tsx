@@ -38,7 +38,7 @@ export function BottomNav({
       className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_30px_var(--border)] backdrop-blur-xl lg:hidden"
       aria-label="Main navigation"
     >
-      <div className="mx-auto grid max-w-md grid-cols-[minmax(0,1fr)_4rem_minmax(0,1fr)] items-end gap-1 px-2 pt-2">
+      <div className="mx-auto grid max-w-md grid-cols-[minmax(0,1fr)_4rem_minmax(0,1fr)] items-end gap-1 px-2 pt-2 max-[359px]:grid-cols-[minmax(0,1fr)_48px_minmax(0,1fr)] max-[359px]:gap-0 max-[359px]:px-0">
         <div className="grid min-w-0 grid-cols-3 items-end">
           {left.map((t) => (
             <TabButton key={t.id} t={t} active={isActive(t.id)} onClick={() => onTab(t.id)} />
@@ -49,7 +49,7 @@ export function BottomNav({
             onClick={onAdd}
             aria-label="Add evidence or case information"
             size="icon"
-            className="-mt-7 size-16 rounded-full border-4 border-card shadow-[0_8px_20px_color-mix(in_oklab,var(--primary)_35%,transparent)] transition-transform active:scale-90"
+            className="-mt-7 size-16 rounded-full border-4 border-card shadow-[0_8px_20px_color-mix(in_oklab,var(--primary)_35%,transparent)] focus-visible:ring-2 focus-visible:ring-offset-2 transition-transform active:scale-90 max-[359px]:-mt-4 max-[359px]:size-[48px]"
           >
             <Plus className="size-7 stroke-[2.5]" />
           </Button>
@@ -81,7 +81,7 @@ function TabButton({
       aria-label={t.label}
       aria-current={active ? "page" : undefined}
       className={cn(
-        "group relative h-[60px] min-w-0 flex-col gap-0.5 rounded-lg px-0 text-[10px] font-extrabold transition-colors",
+        "group relative h-[60px] min-w-0 flex-col gap-0.5 rounded-lg px-0 text-[10px] font-extrabold transition-colors focus-visible:ring-2 focus-visible:ring-inset",
         active ? "text-primary" : "text-muted-foreground hover:bg-muted hover:text-foreground",
       )}
     >
