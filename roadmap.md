@@ -105,3 +105,9 @@
 - [x] Only the background builder makes clones; the app links to them (copies share their twin's clone)
 - [x] Finished filing packet: index (title page, cover letter, table of contents) plus numbered parts with tab dividers, exhibit slip pages, continuous page numbers and bookmarks
 
+
+## Navigation accessibility — verified component changes (24 December 2026)
+- [PR #4](https://github.com/ogstreamz196/imrangreen/pull/4) improves the existing Federal Clean header and three-plus-action-plus-three phone dock. All existing case actions remain; touch controls meet 44×44 CSS px. At 320px the dock labels remain complete without overlap or truncation. No case records, Drive, authentication, backend, native, deployment or dependency changes.
+- Verification: code revision `0963b16e`, [public hosted run 51584231027](https://github.com/ogstreamz196/imrangreen/actions/runs/51584231027), passed TypeScript, production build, scoped lint (no errors; one existing React Refresh warning), and synthetic Chromium checks. No existing unit-test command is defined. Eight profiles (320×568, 390×844, 844×390, 1440×900, each with light/dark fixture class; current palette is unchanged) verified 44px targets, complete labels, callback behavior, Tab/Enter focus, no document overflow, no exceptions, no external requests. The 22 screenshots and geometry report were uploaded as artifact 17766494402 and inspected at representative widths.
+- Testing imported the real presentation components and app CSS, substituting only fictional empty-case fixture data. No real case documents, records, accounts or external services were accessed. This is component-level evidence, not authenticated full-app or live production verification.
+- Release status: exact source checks complete; PR merge and separate deployment/live verification still required. No active design changes remain under this ownership claim.

@@ -38,7 +38,7 @@ export function AppHeader({
   );
   const page = pageTitles[tab];
   const iconButton =
-    "size-11 text-navy-foreground/70 hover:bg-sidebar-accent/15 hover:text-navy-foreground sm:size-9";
+    "size-[44px] shrink-0 text-navy-foreground/70 hover:bg-sidebar-accent/15 hover:text-navy-foreground focus-visible:ring-2 focus-visible:ring-offset-2";
 
   return (
     <header className="case-topbar sticky top-0 z-30 pt-[env(safe-area-inset-top)]">
