@@ -105,3 +105,6 @@
 - [x] Only the background builder makes clones; the app links to them (copies share their twin's clone)
 - [x] Finished filing packet: index (title page, cover letter, table of contents) plus numbered parts with tab dividers, exhibit slip pages, continuous page numbers and bookmarks
 
+
+## In progress — navigation accessibility (24 December 2026)
+- Visual-only scope: `design/accessible-case-navigation` reserves `src/components/evidence/AppHeader.tsx`, `src/components/evidence/BottomNav.tsx`, an isolated synthetic browser fixture under `tests/visual/`, its verification-only public hosted workflow and this roadmap. Preserve every case action and the three-plus-action-plus-three dock; no Drive sync, evidence/records, authentication, backend, native or deployment changes. Do not open real case data in verification. Hold for exact verification and coordinated merge.
