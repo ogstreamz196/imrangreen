@@ -93,7 +93,9 @@ function TabButton({
       >
         <Icon className={cn("size-5", active && "stroke-[2.5]")} />
       </span>
-      <span className="max-w-full truncate tracking-tight max-[359px]:text-[9px] max-[359px]:tracking-[-0.035em]">{t.short ?? t.label}</span>
+      <span className="max-w-full truncate tracking-tight max-[359px]:text-[9px] max-[359px]:tracking-[-0.035em]">
+        {t.short ?? t.label}
+      </span>
       <span
         aria-hidden="true"
         className={cn(
